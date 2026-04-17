@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ex2"/>
+        <attribute name="authors" value="I1HN"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-17 09:13:24 "/>
+        <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTI4OzIwMjYtMDQtMTU7IjA4OjAwOjQ5ICI7MjMwNA=="/>
+        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTI4OzIwMjYtMDQtMTc7IjA5OjEzOjI0ICI7MjsyNDEz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="valorDaCompra, valorDescontado, cashBack" type="Real" array="False" size=""/>
+            <output expression="&quot;Me informe o valor da sua compra:&quot;" newline="True"/>
+            <input variable="valorDaCompra"/>
+            <if expression="valorDaCompra &gt;= 150">
+                <then>
+                    <assign variable="valorDescontado" expression="valorDaCompra - ( valorDaCompra * 2/100)"/>
+                    <output expression="&quot;Sua compra ultrapassou o valor de 150 reais agora ele ser&#225; descontado e ter&#225; o novo valor de: &quot; &amp;valorDescontado" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="cashBack" expression="valorDaCompra * 2/100"/>
+                    <output expression="&quot;Sua compra n&#227;o ultrapassou o valor de 150 reais, portanto voc&#234; receber&#225; um cashaback de: &quot; &amp;toFixed (cashBack, 2)" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
