@@ -4,9 +4,9 @@
         <attribute name="name" value="ex2"/>
         <attribute name="authors" value="I1HN"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-04-17 09:13:24 "/>
+        <attribute name="saved" value="2026-04-17 09:57:52 "/>
         <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTI4OzIwMjYtMDQtMTU7IjA4OjAwOjQ5ICI7MjMwNA=="/>
-        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTI4OzIwMjYtMDQtMTc7IjA5OjEzOjI0ICI7MjsyNDEz"/>
+        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTI4OzIwMjYtMDQtMTc7IjA5OjU3OjUyICI7MzsyNDIz"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -17,11 +17,11 @@
             <if expression="valorDaCompra &gt;= 150">
                 <then>
                     <assign variable="valorDescontado" expression="valorDaCompra - ( valorDaCompra * 2/100)"/>
-                    <output expression="&quot;Sua compra ultrapassou o valor de 150 reais agora ele ser&#225; descontado e ter&#225; o novo valor de: &quot; &amp;valorDescontado" newline="True"/>
+                    <output expression="&quot;Sua compra ultrapassou o valor de 150 reais agora ele ser&#225; descontado em &quot; &amp;valorDaCompra * 2/100 &amp; &quot; e ter&#225; o novo valor de: &quot; &amp;valorDescontado" newline="True"/>
                 </then>
                 <else>
                     <assign variable="cashBack" expression="valorDaCompra * 2/100"/>
-                    <output expression="&quot;Sua compra n&#227;o ultrapassou o valor de 150 reais, portanto voc&#234; receber&#225; um cashaback de: &quot; &amp;toFixed (cashBack, 2)" newline="True"/>
+                    <output expression="&quot;Sua compra teve valor de &quot; &amp;valorDaCompra&amp; &quot; que &#233; abaixo de 150, portanto voc&#234; receber&#225; um cashback de: &quot; &amp;toFixed (cashBack, 2)" newline="True"/>
                 </else>
             </if>
         </body>
