@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ex4"/>
+        <attribute name="authors" value="I1HN"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-17 03:26:04 "/>
+        <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTI4OzIwMjYtMDQtMTc7IjA4OjQyOjE5ICI7MjMwOQ=="/>
+        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTI4OzIwMjYtMDQtMTc7IjAzOjI2OjA0ICI7MzsyNDEw"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="senha, confirmarSenha" type="String" array="False" size=""/>
+            <output expression="&quot;Por favor insira sua senha:&quot;" newline="True"/>
+            <input variable="senha"/>
+            <output expression="&quot;Confirme sua senha por favor:&quot;" newline="True"/>
+            <input variable="confirmarSenha"/>
+            <if expression="senha = confirmarSenha">
+                <then>
+                    <output expression="&quot;Acesso Permitido&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Senha Incorreta&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
